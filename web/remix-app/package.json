@@ -13,7 +13,7 @@
 	"dependencies": {
 		"@platformatic/remix": "^3.6.0",
 		"@remix-run/node": "^2.12.1",
-		"@remix-run/react": "^2.12.1",
+		"@remix-run/react": "^2.17.3",
 		"@remix-run/serve": "^2.12.1",
 		"@tailwindcss/postcss": "^4.1.13",
 		"isbot": "^4.1.0",
